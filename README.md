@@ -23,17 +23,7 @@ The first three calls accept one feature each. The fourth verifies the baseline 
 
 The first committed session stores a canonical copy of the plan. Each subsequent session rejects changes to that contract. A writer obtains a SQLite transaction before replaying the accepted patches, so concurrent callers see each other's committed decisions.
 
-```mermaid
-flowchart TD
-    A[Validate plan and replay accepted patches] --> B{Baseline passes?}
-    B -->|No| C[Stop for repair]
-    B -->|Yes| D{Work remaining?}
-    D -->|No| E[Report completion]
-    D -->|Yes| F[Pick one ready feature and propose a patch]
-    F --> G{All cases pass?}
-    G -->|Yes| H[Commit accepted patch]
-    G -->|No| I[Commit rejection and case feedback]
-```
+![The harness replays accepted changes before proposing one ready feature and recording the results of the full suite.](docs/architecture.svg)
 
 A feature becomes ready when all its prerequisites have passed. Higher priority wins, with ascending ID breaking ties. The generator can only suggest named transformations for the selected feature or previously accepted routes. A separate evaluator runs the fixed input and output pairs through the actual text operations. Rejected patches stay in the audit history and never contribute to the next baseline.
 

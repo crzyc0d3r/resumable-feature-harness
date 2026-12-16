@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="608" viewBox="0 0 960 608" role="img" aria-labelledby="title description">
+  <title id="title">The harness replays accepted changes before proposing one ready feature and recording the results of the full suite.</title>
+  <desc id="description">Validate the plan, replay accepted patches and test the baseline. Stop for repair if it fails, or report completion if no work remains. Otherwise choose one ready feature, propose a patch and run every case. Record the patch only if all cases pass. Save feedback on rejection.</desc>
+  <defs>
+    <style>
+      svg { --bg:#f8fafc; --frame:#cbd8e6; --fg:#152d48; --sub:#3b536b; --line:#59708b; --card:#fff; --end:#152d48; --on:#fff }
+      .green {color:#00786d} .blue {color:#2a5bc0} .amber {color:#b64d18} .violet {color:#6b51b8}
+      .neutral {color:var(--line)} .ink {color:var(--end)}
+      .page {fill:var(--bg)} .outline {stroke:var(--frame);stroke-width:2}
+      .line,.glyph {fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:3}
+      .return {stroke-dasharray:7 7}
+      .box {fill:var(--card);stroke:currentColor;stroke-opacity:.48;stroke-width:1.8}
+      .well {fill:currentColor;fill-opacity:.1}
+      text {font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;text-anchor:middle;font-weight:650;fill:var(--fg)}
+      .main,.title,.mini {letter-spacing:-.3px} .body {font-weight:400;fill:var(--sub)}
+      .tag,.mini {fill:currentColor} .ink .box {fill:var(--end);stroke:none}
+      .ink text {fill:var(--on)} .ink .well {fill:var(--on);fill-opacity:.13} .ink use {color:var(--on)}
+      @media (prefers-color-scheme:dark) {
+        svg {--bg:#101b2a; --frame:#334960; --fg:#f1f5fc; --sub:#c0cfe2; --line:#abbfd7; --card:#1a2b41; --end:#dceaff; --on:#10213a}
+        .green {color:#5ddccb} .blue {color:#94bbff} .amber {color:#ffaf7c} .violet {color:#c2affe}
+      }
+    </style>
+    <g id="list" class="glyph"><path d="m4 10 4 4 7-8m5 4h24M4 24l4 4 7-8m5 4h24M4 38l4 4 7-8m5 4h24"/></g>
+    <g id="shield" class="glyph"><path d="M24 3 6 10v10q0 15 18 25 18-10 18-25V10zM15 23l6 6 12-13"/></g>
+    <g id="rank" class="glyph"><path d="M6 9h36M6 24h26M6 39h15" stroke-width="6"/></g>
+    <g id="pen" class="glyph"><path d="M6 42l3-13L35 3l10 10-26 26-13 3ZM28 10l10 10M9 29l10 10M26 43h17"/></g>
+    <g id="check" class="glyph"><circle cx="24" cy="24" r="20"/><path d="m14 24 7 7 14-15"/></g>
+    <g id="note" class="glyph"><path d="M8 6h32v26H22L8 43ZM15 15h18M15 23h12"/></g>
+  </defs>
+  <rect class="page outline" x="1" y="1" width="958" height="606" rx="24"/>
+  <g class="neutral"><path d="M480 95V129" class="line"/><path d="M474 125h12l-6 10Z" fill="currentColor"/></g>
+  <g class="neutral"><path d="M480 227V261" class="line"/><path d="M474 257h12l-6 10Z" fill="currentColor"/></g>
+  <g class="neutral"><path d="M480 339V373" class="line"/><path d="M474 369h12l-6 10Z" fill="currentColor"/></g>
+  <g class="green"><path d="M480 451V460q0 10 -10 10H278q-10 0 -10 10V485" class="line"/><path d="M262 481h12l-6 10Z" fill="currentColor"/></g>
+  <g class="amber"><path d="M480 451V460q0 10 10 10H682q10 0 10 10V485" class="line"/><path d="M686 481h12l-6 10Z" fill="currentColor"/></g>
+  <g class="ink"><rect class="box" x="162" y="26" width="636" height="68" rx="34"/><circle class="well" cx="208" cy="60" r="27"/><use xlink:href="#list" transform="translate(191 43) scale(0.71)"/><text x="511" y="68" class="main" font-size="23.6" >Validate the plan and replay accepted patches</text></g>
+  <g class="green"><rect class="box" x="95" y="138" width="770" height="88" rx="16"/><circle class="well" cx="141" cy="182" r="27"/><use xlink:href="#shield" transform="translate(124 165) scale(0.71)"/><text x="511" y="178" class="title" font-size="23" >Test the baseline</text><text x="511" y="204" class="body" font-size="19" >Stop for repair on failure. Report completion if no features remain.</text></g>
+  <g class="violet"><rect class="box" x="128" y="270" width="704" height="68" rx="16"/><circle class="well" cx="174" cy="304" r="27"/><use xlink:href="#rank" transform="translate(157 287) scale(0.71)"/><text x="511" y="312" class="title" font-size="23" >Pick one ready feature</text></g>
+  <g class="blue"><rect class="box" x="128" y="382" width="704" height="68" rx="16"/><circle class="well" cx="174" cy="416" r="27"/><use xlink:href="#pen" transform="translate(157 399) scale(0.71)"/><text x="511" y="424" class="title" font-size="23" >Propose a patch and run every case</text></g>
+  <g class="green"><rect class="box" x="72" y="494" width="392" height="88" rx="16"/><circle class="well" cx="118" cy="538" r="27"/><use xlink:href="#check" transform="translate(101 521) scale(0.71)"/><text x="299" y="534" class="title" font-size="23" >All cases pass</text><text x="299" y="560" class="body" font-size="19" >Record the accepted patch.</text></g>
+  <g class="amber"><rect class="box" x="496" y="494" width="392" height="88" rx="16"/><circle class="well" cx="542" cy="538" r="27"/><use xlink:href="#note" transform="translate(525 521) scale(0.71)"/><text x="723" y="534" class="title" font-size="23" >A case fails</text><text x="723" y="560" class="body" font-size="18.5" >Log the rejection and feedback.</text></g>
+</svg>
