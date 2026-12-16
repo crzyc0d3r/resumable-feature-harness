@@ -1,0 +1,5 @@
+[
+  {"id":"slug", "priority":100, "dependencies":["clean"], "cases":[["  New    York ", "new york"], ["AB", "ab"]]},
+  {"id":"label", "priority":70, "dependencies":[], "cases":[["  Blue ", "BLUE"], ["aBc", "ABC"]]},
+  {"id":"clean", "priority":70, "dependencies":[], "cases":[["  Hello ", "Hello"], ["A  b", "A  b"]]}
+]
